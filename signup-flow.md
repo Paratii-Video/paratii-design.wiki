@@ -52,6 +52,7 @@ remarks:
 
 Remarks:
    * Sending paratii will ask for your password.
+   * Should also show transaction history (this is very important to explain how you earned your paratii, and also what you paid for)
    * How do you find the account number of your friend? (why is it a friend?)
    * Should we also show *reputation* here?
 
