@@ -16,7 +16,7 @@
     Welcome, your name!
       
     We have created an account for you, 0x12334566. 
-    This address is associated with the following image, that is unique to your account [show gravatar, not QR code]
+    This address is associated with the following image, that is unique to your account [show identicon, not QR code]
 
     Please write down the following phrase, that can be used to recover your account: 
     list twelve words that are the basis of your account.
